@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linedesk": {
+      "type": "streamable-http",
+      "url": "https://app.linedesk.ai/mcp"
+    }
+  }
+}

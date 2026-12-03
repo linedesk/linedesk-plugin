@@ -1,0 +1,12 @@
+{
+  "name": "linedesk",
+  "displayName": "Linedesk",
+  "version": "1.0.0",
+  "description": "AI phone assistant for businesses: read calls and summaries, find callers, see and change bookings, and change your assistant's settings.",
+  "author": { "name": "Linedesk", "email": "support@linedesk.ai" },
+  "homepage": "https://linedesk.ai",
+  "repository": "https://github.com/linedesk/linedesk-plugin",
+  "license": "MIT",
+  "keywords": ["linedesk", "phone", "calls", "receptionist", "bookings", "calendar", "mcp"],
+  "logo": "assets/logo.svg"
+}
